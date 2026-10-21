@@ -1,7 +1,7 @@
 # References
 
 - [Technical documentation](https://github.com/han33-dotcom/TechScout/tree/main/docs)
-- [Shared agent instructions — prepared on the foundation branch](https://github.com/han33-dotcom/TechScout/blob/ci/team-workflow-foundation/AGENTS.md)
+- [Shared agent instructions](https://github.com/han33-dotcom/TechScout/blob/main/AGENTS.md)
 - [Task tracker](https://github.com/han33-dotcom/TechScout/issues)
 - [Project board](https://github.com/users/han33-dotcom/projects/2)
 
