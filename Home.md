@@ -8,5 +8,5 @@ General project context and meeting records.
 - [References](References)
 
 Technical guides live in the [repository documentation](https://github.com/han33-dotcom/TechScout/tree/main/docs).
-Tasks live in [GitHub Issues](https://github.com/han33-dotcom/TechScout/issues) and the [TechScout board](https://github.com/users/han33-dotcom/projects/2).
+Tasks live in [GitHub Issues](https://github.com/han33-dotcom/TechScout/issues) and the [project board](https://github.com/users/han33-dotcom/projects/3).
 Keep code-affecting decisions in reviewed repository documents and link them here.
